@@ -7,16 +7,16 @@
 		<PluginId>CustomSabersLite</PluginId>
 		<PluginName>CustomSabersLite</PluginName>
 		<Authors>qqrz997</Authors>
-		<Version>1.0.4</Version>
-		<GameVersion>1.42.0</GameVersion>
+		<Version>1.1.0</Version>
+		<GameVersion>1.47.0</GameVersion>
 		<Description>Allows replacement of the default sabers with custom sabers.</Description>
 	</PropertyGroup>
 
 	<!-- Plugin Dependencies -->
 	<ItemGroup>
-		<DependsOn Include="BSIPA" Version="^4.3.5"/>
-		<DependsOn Include="BeatSaberMarkupLanguage" Version="^1.12.0"/>
-		<DependsOn Include="SiraUtil" Version="^3.1.12"/>
+		<DependsOn Include="BSIPA" Version="^4.3.0"/>
+		<DependsOn Include="BeatSaberMarkupLanguage" Version="^1.14.0"/>
+		<DependsOn Include="SiraUtil" Version="^3.5.0"/>
 		<DependsOn Include="SabersCore" Version="^1.1.0"/>
 	</ItemGroup>
 	
